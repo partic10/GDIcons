@@ -1,0 +1,17 @@
+{
+ "name":"GDIcons",
+ "faces": [
+  {
+  "regular": {
+  "weight": 400,
+  "style": "normal",
+  "src": "icons/GDIcons-reg.woff2"
+  },
+  {
+  "bold": {
+  "weight": 500,
+  "style": "normal",
+  "src": "icons/GDIcons-Bold.woff2"
+    }
+   ]
+  }
