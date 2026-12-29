@@ -1,2 +1,2 @@
 # GDIcons
-A Type of Font Family based on Geometry Dash.
+This is a Geometry Dash type of Font Family.
