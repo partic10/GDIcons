@@ -1,17 +1,20 @@
 {
- "name":"GD Icons",
- "faces": [
-  {
-  "regular": {
-  "weight": 400,
-  "style": "normal",
-  "src": "icons/GDIcons-reg.ttf"
-  },
-  {
-  "bold": {
-  "weight": 500,
-  "style": "normal",
-  "src": "icons/GDIcons-Bold.ttf"
+  "name": "GD Icons",
+  "icons": {
+    "cube": {
+      "glyph": "game_cube",
+      "ligature": "gdgryn-cube",
+      "src": "icons/robtop.svg"
+    },
+    "spike": {
+      "glyph": "game_spike",
+      "ligature": "gdgryn-spike",
+      "src": "icons/spike.svg"
+    },
+    "block": {
+      "glyph": "game_block",
+      "ligature": "gdgryn-block",
+      "src": ”icons/block.svg"
     }
-   ]
   }
+}
